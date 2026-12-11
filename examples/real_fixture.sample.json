@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-1",
+    "title": "示例岗位一",
+    "company": "示例企业",
+    "source": "synthetic"
+  },
+  {
+    "id": "sample-2",
+    "title": "示例岗位二",
+    "company": "示例企业",
+    "source": "synthetic"
+  }
+]

@@ -1,0 +1,13 @@
+"""PostgreSQL migrations in execution order."""
+
+MIGRATIONS = (
+    "v0001_initial",
+    "v0002_runtime_compat",
+    "v0003_sqlite_import_ledger",
+    "v0004_long_text_unique_keys",
+    "v0005_position_classifier_parity",
+    "v0006_source_record_current_identity",
+    "v0007_company_key_parity",
+    "v0009_position_classification_cache",
+    "v0010_company_public_quality",
+)

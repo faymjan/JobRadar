@@ -1,0 +1,11 @@
+[Unit]
+Description=JobRadar 来源增量监控定时器
+
+[Timer]
+# 每 6 小时运行一次，避开整点高峰。
+OnCalendar=*-*-* 02,08,14,20:17:00
+Persistent=true
+Unit=job-radar-beta-collect.service
+
+[Install]
+WantedBy=timers.target

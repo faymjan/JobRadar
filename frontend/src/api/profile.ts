@@ -1,0 +1,1 @@
+import{api}from'./client';import type{ProfileResponse,UserProfile}from'../types';export const getProfile=()=>api<ProfileResponse>('/api/v2/profile');export const updateProfile=(profile:UserProfile)=>api<ProfileResponse>('/api/v2/profile',{method:'PUT',body:JSON.stringify(profile)});

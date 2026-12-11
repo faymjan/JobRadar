@@ -1,0 +1,61 @@
+{
+  "note": "SYNTHETIC sample for local smoke tests ONLY; not real data. Copy to app/baseline_jobs.json to run import-baseline locally.",
+  "generated_from": "synthetic",
+  "count": 3,
+  "jobs": [
+    {
+      "job_id": "synthetic-td1-1",
+      "job_key": "synthetic|示例企业A|海外产品经理",
+      "company": "示例企业 A",
+      "position": "海外产品经理（示例）",
+      "location": "上海",
+      "industry": "示例行业",
+      "batch": "synthetic",
+      "jiebie_years": "2027",
+      "requirements": "合成样例，仅用于本地冒烟测试",
+      "apply_url": "https://example.com/job/td1-1",
+      "deadline_at": null,
+      "deadline_raw": "招满即止",
+      "deadline_evidence": "synthetic",
+      "sources": [
+        "td1"
+      ]
+    },
+    {
+      "job_id": "synthetic-fs24-1",
+      "job_key": "synthetic|示例企业B|RAG系统开发",
+      "company": "示例企业 B",
+      "position": "RAG 系统开发（示例）",
+      "location": "深圳",
+      "industry": "示例行业",
+      "batch": "synthetic",
+      "jiebie_years": "2027",
+      "requirements": "合成样例，仅用于本地冒烟测试",
+      "apply_url": "https://example.com/job/fs24-1",
+      "deadline_at": null,
+      "deadline_raw": "招满即止",
+      "deadline_evidence": "synthetic",
+      "sources": [
+        "fs24"
+      ]
+    },
+    {
+      "job_id": "synthetic-xl-1",
+      "job_key": "synthetic|示例企业C|国际化业务分析",
+      "company": "示例企业 C",
+      "position": "国际化业务分析（示例）",
+      "location": "北京",
+      "industry": "示例行业",
+      "batch": "synthetic",
+      "jiebie_years": "2027",
+      "requirements": "合成样例，仅用于本地冒烟测试",
+      "apply_url": "https://example.com/job/xl-1",
+      "deadline_at": null,
+      "deadline_raw": "招满即止",
+      "deadline_evidence": "synthetic",
+      "sources": [
+        "xl"
+      ]
+    }
+  ]
+}
