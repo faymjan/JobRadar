@@ -7,7 +7,7 @@ Project Lead · Campus practice project / 项目负责人 · 学校实践项目
 
 [Product entry / 产品入口](https://jobradar.rice.vin/)
 
-[![Stars](https://img.shields.io/github/stars/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/stargazers) [![Forks](https://img.shields.io/github/forks/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/network/members) [![Issues](https://img.shields.io/github/issues/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/issues) [![PRs](https://img.shields.io/github/issues-pr/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/pulls) ![License: see repo](https://img.shields.io/badge/license-see%20repo-lightgrey?style=for-the-badge)
+[![Stars](https://img.shields.io/github/stars/faymjan/JobRadar?style=for-the-badge)](https://github.com/faymjan/JobRadar/stargazers) [![Forks](https://img.shields.io/github/forks/faymjan/JobRadar?style=for-the-badge)](https://github.com/faymjan/JobRadar/network/members) [![Issues](https://img.shields.io/github/issues/faymjan/JobRadar?style=for-the-badge)](https://github.com/faymjan/JobRadar/issues) [![PRs](https://img.shields.io/github/issues-pr/faymjan/JobRadar?style=for-the-badge)](https://github.com/faymjan/JobRadar/pulls) ![License: see repo](https://img.shields.io/badge/license-see%20repo-lightgrey?style=for-the-badge)
 
 > **For developers | 面向开发者**：一个可运行的「LLM 辅助数据治理」参考实现——企业主体归一、结构化输出、证据校验与发布门禁、检索匹配串成完整链路，并附带合成数据 Quick Start。
 > A runnable reference for LLM-assisted data governance: entity resolution, structured outputs, evidence-backed publication gates, search and matching, with a synthetic-data Quick Start.
