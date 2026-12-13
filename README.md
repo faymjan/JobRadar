@@ -7,6 +7,11 @@ Project Lead · Campus practice project / 项目负责人 · 学校实践项目
 
 [Product entry / 产品入口](https://jobradar.rice.vin/)
 
+[![Stars](https://img.shields.io/github/stars/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/stargazers) [![Forks](https://img.shields.io/github/forks/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/network/members) [![Issues](https://img.shields.io/github/issues/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/issues) [![PRs](https://img.shields.io/github/issues-pr/faymjan/job-radar-public?style=for-the-badge)](https://github.com/faymjan/job-radar-public/pulls) ![License: see repo](https://img.shields.io/badge/license-see%20repo-lightgrey?style=for-the-badge)
+
+> **For developers | 面向开发者**：一个可运行的「LLM 辅助数据治理」参考实现——企业主体归一、结构化输出、证据校验与发布门禁、检索匹配串成完整链路，并附带合成数据 Quick Start。
+> A runnable reference for LLM-assisted data governance: entity resolution, structured outputs, evidence-backed publication gates, search and matching, with a synthetic-data Quick Start.
+
 ## Product overview | 产品概览
 
 JobRadar addresses fragmented campus-recruitment information, duplicate employer entities, and inconsistent job fields. It combines AI-assisted semantic processing, structured data governance, and search and matching workflows to help candidates discover relevant opportunities.
@@ -104,3 +109,39 @@ python tests/test_visibility_rules.py   # 见下方"测试边界"说明
 | 浏览器 E2E / PostgreSQL 集成 / 真实同步 / 迁移工具（7 项） | **SKIP — 外部依赖**：需真实浏览器、PostgreSQL、生产服务端点，不属于公开快照可验证范围 |
 
 生产数据、真实 API 与外部服务未在本快照测试中使用。
+
+## Why this project matters / 值得关注的原因
+
+- **Reusable pipeline / 可复用管线**：从多源岗位 → 归一化 → 证据校验 → 人工复核 → 发布门禁 → 检索/匹配的端到端流程，可迁移到招聘聚合、信息去重与内容治理场景。
+- **Engineering details / 工程细节**：分页与大结果集性能排查、幂等重算、权限与安全回归测试，均带可执行的 `main()` 风格回归脚本。
+- **Honest bounds / 诚实边界**：README 明确区分 30 项通过项、数据规模 SKIP 与外部依赖 SKIP，不把脱敏快照包装成生产系统。
+
+## Screenshots & live demo / 界面与在线演示
+
+> This is a **de-identified source snapshot**. It intentionally contains no screenshots with real business/user data, and none are fabricated here. The architecture is illustrated by the Mermaid diagram above; use the live entry to see the real product UI.
+> 本仓库是**脱敏源码快照**，按合规要求不含含真实业务/用户数据的截图，也不在此伪造演示画面。架构见上方 Mermaid 图，真实界面请通过在线入口查看。
+
+- **Live product / 在线产品**: https://jobradar.rice.vin/
+- **Run locally / 本地运行**: see *Quick start* above; use only the included synthetic samples / 仅使用内置合成样例。
+
+## Contributing / 贡献指南
+
+Contributions and discussions are welcome:
+
+- **Issues**: report a reproducible bug, ask a question, or propose an improvement. Please do **not** paste real credentials, personal data, or restricted research assets. / 提交可复现的问题、提问或改进建议；请勿粘贴真实凭据、个人信息或受限科研资产。
+- **Forks**: fork freely for learning, adaptation, or experiments. This is the most welcome form of reuse. / 欢迎自由 Fork 用于学习、改造与实验。
+- **Pull requests**: small, focused fixes to this snapshot are welcome. Keep changes consistent with the de-identified scope. / 欢迎针对本快照的小型、聚焦修复，保持脱敏范围一致。
+- Related original research repositories remain **private** with full history; they are not part of this snapshot. / 原始科研仓保持完整历史与私有状态，不在本快照范围内。
+
+## Support this project / 支持项目
+
+If this project helps you, please **⭐ Star** the repo and consider forking it for your own experiments. Stars and issues are the main signal that keeps this project maintained — no fake engagement is used or requested. / 如果本项目对你有帮助，欢迎 **⭐ Star** 并 Fork 用于自己的实践；Star 与 Issue 是维持项目维护的主要信号，本项目不使用也不要求任何虚假互动。
+
+## License / 许可
+
+No open-source license is granted for this snapshot. Source is published as a portfolio showcase; reuse requires the author's permission. See *About this snapshot*.
+中文：本快照未授予开源许可证，仅用于作品集展示；再使用需作者许可，第三方/科研成果权属由作者自行确认。
+
+---
+
+*Bilingual README · Maintained by [@faymjan](https://github.com/faymjan) · Star ⭐ if useful*
